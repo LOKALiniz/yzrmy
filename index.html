@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Mesajı ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="matrix-canvas" class="hidden"></canvas>
+    
+    <div id="loading-screen">
+        <div class="loader"></div>
+        <p>Sistem dosyaları okunuyor...</p>
+    </div>
+
+    <div id="warning-screen" class="hidden">
+        <h1 class="warning-text">⚠️ İZİNSİZ ERİŞİM TESPİT EDİLDİ!</h1>
+        <p class="warning-subtext">Bağlantı güvenli değil. IP adresi izleniyor...</p>
+        <p class="warning-subtext">Sistem kilitleniyor.</p>
+    </div>
+
+    <div id="terminal" class="hidden">
+        <div id="output"></div>
+        <div id="input-area" class="hidden">
+            <span class="prompt">Giriş Tarihi (GG.AA.YYYY):</span>
+            <input type="text" id="userInput" autofocus autocomplete="off">
+        </div>
+    </div>
+
+    <div id="access-denied" class="hidden">
+        <h1>❌ ERİŞİM ENGELLENDİ</h1>
+        <p>Yanlış tarih! Dikkatli ol aşkım. :)</p>
+        <button onclick="location.reload()" style="padding:10px 20px; cursor:pointer; margin-top:20px;">Tekrar Dene</button>
+    </div>
+
+    <div id="final-surprise" class="hidden">
+        <div class="glow-card">
+            <h1>Hoş Geldin Sevgilim! ❤️</h1>
+            <div class="time-in-card">
+                <p>Seninle Tam;</p>
+                <div id="timer">
+                    <span id="days">0</span> Gün <span id="hours">0</span> Saat<br>
+                    <span id="mins">0</span> Dakika <span id="secs">0</span> Saniye
+                </div>
+                <p>Beraberiz...</p>
+            </div>
+            <div class="message-box">"Seninle tanıştığım o gün, hayatımın en güzel günüydü. İyi ki varsın!"</div>
+            <div class="vip-box">Hayatımdaki En Güzel Şeysin</div>
+            <p style="margin-top:20px;">14 Şubat Sevgililer Günümüz Kutlu Olsun! 🌹</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

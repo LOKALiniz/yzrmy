@@ -1,0 +1,90 @@
+body {
+    background-color: #000;
+    color: #00ff41;
+    font-family: 'Courier New', monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+#matrix-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.4;
+}
+
+.hidden { display: none !important; }
+
+/* Yükleme Ekranı */
+#loading-screen { text-align: center; }
+.loader {
+    border: 5px solid #333;
+    border-top: 5px solid #00ff41;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 20px;
+}
+@keyframes spin { 100% { transform: rotate(360deg); } }
+
+/* Uyarı Ekranı */
+#warning-screen { text-align: center; color: #ff0000; z-index: 10; }
+.warning-text {
+    font-size: 2rem;
+    text-shadow: 0 0 15px #ff0000;
+    animation: blink 0.5s infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }
+
+/* Terminal */
+#terminal { width: 90%; max-width: 650px; z-index: 10; }
+#output p { margin: 5px 0; font-size: 0.9rem; line-height: 1.2; }
+#userInput {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #00ff41;
+    color: #fff;
+    font-family: 'Courier New', monospace;
+    outline: none;
+    width: 140px;
+    font-size: 1.1rem;
+}
+
+/* Final Kartı */
+.glow-card {
+    background: white;
+    color: #333;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 30px rgba(255, 77, 109, 0.6);
+    font-family: 'Segoe UI', sans-serif;
+    max-width: 400px;
+}
+.time-in-card {
+    background: #fff0f3;
+    padding: 15px;
+    border-radius: 10px;
+    margin: 20px 0;
+    color: #ff4d6d;
+}
+#timer span { font-size: 1.4rem; font-weight: bold; }
+.vip-box { background: #ff4d6d; color: white; padding: 8px 20px; border-radius: 20px; display: inline-block; }
+
+/* Kalp Yağmuru */
+.heart-drop {
+    position: fixed;
+    top: -10%;
+    font-size: 24px;
+    z-index: 1000;
+    animation: fall linear forwards;
+}
+@keyframes fall { to { transform: translateY(110vh); } }
